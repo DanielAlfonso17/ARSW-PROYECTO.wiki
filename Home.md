@@ -1,4 +1,5 @@
 # OfferBuy
+![LogoOfer](https://github.com/DanielAlfonso17/CVDS-LABORATORIO8/blob/master/logo.png)
 ## Objetivo
 Proponer una nueva forma de comercio electrónico, donde haya comunicación en tiempo real entre cliente-vendedor mediante ventas, solicitud de descuentos y subastas.
 ## Autor: Daniel Felipe Alfonso Bueno 
