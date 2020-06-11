@@ -22,4 +22,4 @@ Queremos solucionar esto con un chat en tiempo real con el vendedor, también el
 
 ## Historias de usuario
 Se adjunta el link de los casos de usuario en Trello para su visualización.
-[Casos de uso](https://trello.com/b/wS3iex6J/arsw-offerbuy)
+[Casos de uso](https://github.com/DanielAlfonso17/CVDS-LABORATORIO8/blob/master/DiagramaFoto.PNG)
