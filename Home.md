@@ -18,8 +18,8 @@ responder dos semanas después o incluso no respondernos al no ser clara la plat
 #### Propuesta de valor
 Queremos solucionar esto con un chat en tiempo real con el vendedor, también el cliente podrá solicitar descuentos, el vendedor podra aceptarlos o rechazarlos. Ademas existira un sistema de subastas que realizara el vendedor escogiendo algún producto a subastar,generando otro tipo de venta de productos para multiples usuarios.  
 ##### Modelo
-![clases](./Diagramas/Clases/DiagramaFoto.PNG)
+![clases](https://github.com/DanielAlfonso17/CVDS-LABORATORIO8/blob/master/DiagramaFoto.PNG)
 
 ## Historias de usuario
 Se adjunta el link de los casos de usuario en Trello para su visualización.
-[Casos de uso](https://github.com/DanielAlfonso17/CVDS-LABORATORIO8/blob/master/DiagramaFoto.PNG)
+[Casos de uso](https://trello.com/b/wS3iex6J/arsw-proyecto)
